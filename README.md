@@ -1,1 +1,1 @@
-this is test file1 for merge conflict. its in testing mode.
+this is the  test file2 for merge conflictand its in testing mode.
